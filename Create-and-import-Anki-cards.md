@@ -1,56 +1,58 @@
 # Create and import Anki cards
 
-After saving history, with translate-shell.vim, you can import your history file to [Anki](https://apps.ankiweb.net/). The steps to do it are described below. I'll describe the way to create cards with audio. I've set the following format for keeping history: `g:trans_history_format = '%s;%t;%as;%at`. The table looks like in the following screenshot:
+After saving history, with translate-shell.vim, you can import your history file to [Anki](https://apps.ankiweb.net/).
 
-SCREEN
+The steps to do it are described below. I'll describe the way to create cards with audio. I've set the following format for keeping history: `g:trans_history_format = '%s;%t;%as;%at`. The table looks like in the following screenshot:
+
+![table](https://github.com/echuraev/translate-shell.vim/blob/master/doc/anki_wiki/table.png)
 
 ## Creating new type of cards
 
 After opening Anki for the first time, I'll see the main window like on the screen:
 
-SCREEN
+![anki1](https://github.com/echuraev/translate-shell.vim/blob/master/doc/anki_wiki/anki1.png)
 
-Default card time have only two fields: _**Front**_ and _**Back**_. We have to create card type that supports adding audio files.
+Default card type have only two fields: `Front` and `Back`. We have to create card type that supports adding audio files.
 
-* Click on the _Add_ button and after that on the _Type_ button. See on the screen:
+* Click on the `Add` button and after that on the `Type` button. See on the screen:
 
-  SCREEN
+  ![anki2](https://github.com/echuraev/translate-shell.vim/blob/master/doc/anki_wiki/anki2.png)
 
-* Click on the _Manage_ button:
+* Click on the `Manage` button:
 
-  SCREEN
+  ![anki3](https://github.com/echuraev/translate-shell.vim/blob/master/doc/anki_wiki/anki3.png)
 
-* Click on the _Add_ button:
+* Click on the `Add` button:
 
-  SCREEN
+  ![anki4](https://github.com/echuraev/translate-shell.vim/blob/master/doc/anki_wiki/anki4.png)
 
 * Select template of type card to add and enter the name of type:
 
-  SCREEN SCREEN
+  ![anki5_1](https://github.com/echuraev/translate-shell.vim/blob/master/doc/anki_wiki/anki5_1.png) ![anki5_2](https://github.com/echuraev/translate-shell.vim/blob/master/doc/anki_wiki/anki5_2.png)
 
-* Select created type and click on _Choose_:
+* Select created type and click on `Choose`:
 
-  SCREEN
+  ![anki6](https://github.com/echuraev/translate-shell.vim/blob/master/doc/anki_wiki/anki6.png)
 
-* Click on the _Fields..._ button and add two fields: `Front audio` and `Back audio`:
+* Click on the `Fields...` button and add two fields: `Front audio` and `Back audio`:
 
-  SCREEN
+  ![anki7](https://github.com/echuraev/translate-shell.vim/blob/master/doc/anki_wiki/anki7.png)
 
-* Press on the _Cards..._ button and `Front template` and `Back template` in the same way like on the screen:
+* Press on the `Cards...` button and `Front template` and `Back template` in the same way like on the screen:
 
-  SCREEN
+  ![anki8](https://github.com/echuraev/translate-shell.vim/blob/master/doc/anki_wiki/anki8.png)
 
-* Close ***Add*** window.
+* Close `Add` window.
 
 ## Import translate-shell.vim history to Anki
 
 * Click `File` -> `Import...` and select your history file.
 
-  SCREEN
+  ![anki9](https://github.com/echuraev/translate-shell.vim/blob/master/doc/anki_wiki/anki9.png)
 
 * Select created type of cards and deck to import the cards:
 
-  SCREEN
+  ![anki10](https://github.com/echuraev/translate-shell.vim/blob/master/doc/anki_wiki/anki10.png)
 
 * Copy all `mp3` files from directory with history file to Anki media directory. Default Anki media directory is: `~/Documents/Anki/UserName/collection.media/`.
 
